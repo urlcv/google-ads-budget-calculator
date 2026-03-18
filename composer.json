@@ -1,0 +1,37 @@
+{
+    "name": "urlcv/google-ads-budget-calculator",
+    "description": "See what a small Google Ads budget will realistically get you — clicks, conversions, and a clear next step. Frontend-only tool at urlcv.com.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["google-ads", "ppc", "budget", "calculator", "marketing", "advertising"],
+    "homepage": "https://urlcv.com/tools/google-ads-budget-calculator",
+    "authors": [
+        {
+            "name": "URLCV",
+            "homepage": "https://urlcv.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (Blade views)"
+    },
+    "autoload": {
+        "psr-4": {
+            "URLCV\\GoogleAdsBudgetCalculator\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "URLCV\\GoogleAdsBudgetCalculator\\Laravel\\GoogleAdsBudgetCalculatorServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
